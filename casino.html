@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Highrise Blackjack Suite | Highrise Casino</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600;700&family=Cinzel:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold-primary: #FFD700;
+            --gold-secondary: #D4AF37;
+            --gold-tertiary: #F5D07A;
+            --red-primary: #E52B2B;
+            --red-secondary: #8B0000;
+            --black-primary: #0A0A0A;
+            --black-secondary: #1A1A1A;
+            --green-primary: #2E8B57;
+            --green-secondary: #006400;
+            --felt-green: #0B4619;
+        }
+        
+        body {
+            background: radial-gradient(circle at center, rgba(11,70,25,0.8) 0%, rgba(0,0,0,0.9) 100%),    
+            url('https://images.unsplash.com/photo-1596838132731-3301c3fd4317?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        /* Casino Layout */
+        .casino-container {
+            display: grid;
+            grid-template-areas:
+                "header header"
+                "main sidebar"
+                "footer footer";
+            grid-template-columns: 1fr 300px;
+            gap: 20px;
+            padding: 20px;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        .casino-header {
+            grid-area: header;
+            background: linear-gradient(90deg, rgba(0,0,0,0.7) 0%, rgba(20,20,20,0.9) 50%, rgba(0,0,0,0.7) 100%);
+            border-bottom: 3px solid var(--gold-primary);
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            position: relative;
+            z-index: 10;
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            color: var(--gold-primary);
+            text-shadow: 0 0 10px rgba(255,215,0,0.5);
+            letter-spacing: 3px;
+            position: relative;
+        }
+
+        .logo::after {
+            content: "♠ ♥ ♣ ♦";
+            position: absolute;
+            bottom: -15px;
+            left: 0;
+            font-size: 1rem;
+            letter-spacing: 5px;
+            color: var(--red-primary);
+        }
+
+        .live-badge {
+            background: var(--red-primary);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(229, 43, 43, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(229, 43, 43, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(229, 43, 43, 0); }
+        }
+
+        /* Main Content */
+        .main-content {
+            grid-area: main;
+            display: grid;
+            gap: 20px;
+        }
+
+        /* Game Stats Panel */
+        .game-stats {
+            background: rgba(10, 10, 10, 0.85);
+            border: 1px solid var(--gold-secondary);
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .game-stats::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold-primary), var(--gold-secondary), var(--gold-primary));
+        }
+
+        .panel-title {
+            font-family: 'Playfair Display', serif;
+            color: var(--gold-primary);
+            font-size: 1.8rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .panel-title::after {
+            content: "";
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold-primary), transparent);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .stat-card {
+            background: rgba(20, 20, 20, 0.7);
+            border: 1px solid rgba(255, 215, 0, 0.2);
+            border-radius: 8px;
+            padding: 20px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 215, 0, 0.1);
+            border-color: var(--gold-primary);
+        }
+
+        .stat-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255,215,0,0.05) 0%, rgba(255,215,0,0) 50%);
+            z-index: -1;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: #AAA;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 0;
+            color: var(--gold-primary);
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .stat-subtext {
+            font-size: 0.8rem;
+            color: #777;
+            margin-top: 5px;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            grid-area: sidebar;
+            display: grid;
+            gap: 20px;
+        }
+
+        /* Leaderboard */
+        .leaderboard {
+            background: rgba(10, 10, 10, 0.85);
+            border: 1px solid var(--gold-secondary);
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .leaderboard-title {
+            font-family: 'Playfair Display', serif;
+            color: var(--gold-primary);
+            font-size: 1.5rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        .player-rank {
+            display: flex;
+            align-items: center;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            background: rgba(20, 20, 20, 0.7);
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .player-rank:hover {
+            background: rgba(255, 215, 0, 0.1);
+            transform: translateX(5px);
+        }
+
+        .rank {
+            font-weight: bold;
+            color: var(--gold-primary);
+            width: 30px;
+            text-align: center;
+        }
+
+        .player-name {
+            flex-grow: 1;
+            padding: 0 15px;
+        }
+
+        .player-chips {
+            font-weight: bold;
+            color: var(--gold-primary);
+        }
+
+        /* Recent Activity */
+        .activity-feed {
+            background: rgba(10, 10, 10, 0.85);
+            border: 1px solid var(--gold-secondary);
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .activity-item {
+            display: flex;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+        }
+
+        .activity-icon {
+            width: 30px;
+            height: 30px;
+            background: rgba(255, 215, 0, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            color: var(--gold-primary);
+        }
+
+        .activity-details {
+            flex-grow: 1;
+        }
+
+        .activity-player {
+            font-weight: bold;
+            margin-bottom: 3px;
+        }
+
+        .activity-action {
+            font-size: 0.8rem;
+            color: #AAA;
+        }
+
+        .activity-amount {
+            font-weight: bold;
+            color: var(--gold-primary);
+        }
+
+        /* Footer */
+        .casino-footer {
+            grid-area: footer;
+            background: rgba(0, 0, 0, 0.7);
+            border-top: 1px solid var(--gold-secondary);
+            padding: 15px;
+            text-align: center;
+            color: #777;
+            font-size: 0.8rem;
+        }
+
+        /* Chips */
+        .chip {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 30%, var(--gold-primary), var(--gold-secondary));
+            margin-right: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+            position: relative;
+        }
+
+        .chip::after {
+            content: "";
+            position: absolute;
+            top: 5px;
+            left: 5px;
+            right: 5px;
+            bottom: 5px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 215, 0, 0.5);
+        }
+
+        /* Animations */
+        @keyframes dealCard {
+            0% { transform: rotate(-5deg) translateY(-20px); opacity: 0; }
+            100% { transform: rotate(0) translateY(0); opacity: 1; }
+        }
+
+        .animate-deal {
+            animation: dealCard 0.5s ease-out forwards;
+        }
+
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .casino-container {
+                grid-template-areas:
+                    "header header"
+                    "main main"
+                    "sidebar sidebar"
+                    "footer footer";
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .logo {
+                font-size: 1.8rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .casino-header {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="casino-container">
+        <header class="casino-header animate__animated animate__fadeInDown">
+            <div class="logo">Highrise BLACKJACK</div>
+            <div class="live-badge">Live Dealer</div>
+        </header>
+
+        <main class="main-content">
+            <section class="game-stats animate__animated animate__fadeIn">
+                <h2 class="panel-title">Game Statistics</h2>
+                <div class="stats-grid">
+                    <div class="stat-card animate-deal" style="animation-delay: 0.1s">
+                        <div class="stat-label">Total Players</div>
+                        <div class="stat-value" id="total-players">{{ players }}</div>
+                        <div class="stat-subtext">All-time unique players</div>
+                    </div>
+                    
+                    <div class="stat-card animate-deal" style="animation-delay: 0.2s">
+                        <div class="stat-label">Active Players</div>
+                        <div class="stat-value" id="active-players">{{ active }}</div>
+                        <div class="stat-subtext">Currently in room</div>
+                    </div>
+                    
+                    <div class="stat-card animate-deal" style="animation-delay: 0.3s">
+                        <div class="stat-label">Total Bets</div>
+                        <div class="stat-value"><span class="chip"></span><span id="total-bets">{{ bets }}</span></div>
+                        <div class="stat-subtext">Chips wagered</div>
+                    </div>
+                    
+                    <div class="stat-card animate-deal" style="animation-delay: 0.4s">
+                        <div class="stat-label">Current Bets</div>
+                        <div class="stat-value"><span class="chip"></span><span id="current-bets">{{ current }}</span></div>
+                        <div class="stat-subtext">On the table now</div>
+                    </div>
+                    
+                    <div class="stat-card animate-deal" style="animation-delay: 0.5s">
+                        <div class="stat-label">Total Wins</div>
+                        <div class="stat-value"><span class="chip"></span><span id="total-wins">{{ wins }}</span></div>
+                        <div class="stat-subtext">Paid out to players</div>
+                    </div>
+                    
+                    <div class="stat-card animate-deal" style="animation-delay: 0.6s">
+                        <div class="stat-label">Games Played</div>
+                        <div class="stat-value" id="games-played">{{ games }}</div>
+                        <div class="stat-subtext">Completed rounds</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <aside class="sidebar">
+            <section class="leaderboard animate__animated animate__fadeIn">
+                <h2 class="leaderboard-title">RICHIE RICHS</h2>
+                <div id="leaderboard-container">
+                    {% for rank, player, chips in leaderboard %}
+                    <div class="player-rank">
+                        <div class="rank">{{ rank }}</div>
+                        <div class="player-name">{{ player }}</div>
+                        <div class="player-chips"><span class="chip"></span>{{ "{:,}".format(chips) }}</div>
+                    </div>
+                    {% else %}
+                    <p>No players yet</p>
+                    {% endfor %}
+                </div>
+            </section>
+
+            <section class="activity-feed animate__animated animate__fadeIn">
+                <h2 class="leaderboard-title">Recent Winners</h2>
+                <div id="activity-container">
+                    {% for winner in recent_winners %}
+                    <div class="activity-item">
+                        <div class="activity-icon">♠</div>
+                        <div class="activity-details">
+                            <div class="activity-player">{{ winner[0] }}</div>
+                            <div class="activity-action">Won <span class="activity-amount">{{ "{:,}".format(winner[1]) }} chips</span></div>
+                        </div>
+                    </div>
+                    {% else %}
+                    <p>No recent winners</p>
+                    {% endfor %}
+                </div>
+            </section>
+        </aside>
+
+        <footer class="casino-footer">
+            <p>Last Updated: <span id="last-updated">{{ updated }}</span> | © 2023 Highrise Blackjack Suite | Highrise Casino</p>
+        </footer>
+    </div>
+
+    <script>
+        // Update data periodically
+        async function fetchData() {
+            try {
+                const response = await fetch('/data');
+                if (!response.ok) throw new Error('Network response was not ok');
+                const data = await response.json();
+                
+                // Update stats
+                document.getElementById('total-players').textContent = data.players;
+                document.getElementById('active-players').textContent = data.active;
+                document.getElementById('total-bets').textContent = data.bets;
+                document.getElementById('current-bets').textContent = data.current;
+                document.getElementById('total-wins').textContent = data.wins;
+                document.getElementById('games-played').textContent = data.games;
+                document.getElementById('last-updated').textContent = data.updated;
+                
+                // Update leaderboard
+                const leaderboardContainer = document.getElementById('leaderboard-container');
+                leaderboardContainer.innerHTML = data.leaderboard.map(([rank, player, chips]) => `
+                    <div class="player-rank">
+                        <div class="rank">${rank}</div>
+                        <div class="player-name">${player}</div>
+                        <div class="player-chips"><span class="chip"></span>${chips.toLocaleString()}</div>
+                    </div>
+                `).join('') || '<p>No players yet</p>';
+                
+                // Update activity feed
+                const activityContainer = document.getElementById('activity-container');
+                activityContainer.innerHTML = data.recent_winners.slice(-5).reverse().map(winner => `
+                    <div class="activity-item">
+                        <div class="activity-icon">♠</div>
+                        <div class="activity-details">
+                            <div class="activity-player">${winner[0]}</div>
+                            <div class="activity-action">Won <span class="activity-amount">${winner[1].toLocaleString()} chips</span></div>
+                        </div>
+                    </div>
+                `).join('') || '<p>No recent winners</p>';
+                
+            } catch (error) {
+                console.error('Error fetching data:', error);
+            }
+        }
+
+        // Initial fetch and then every 60 seconds
+        fetchData();
+        setInterval(fetchData, 60000);
+    </script>
+</body>
+</html>

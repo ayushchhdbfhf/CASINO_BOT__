@@ -1,0 +1,230 @@
+{
+  "active": false,
+  "players": {},
+  "bet_timer_active": false,
+  "game_timer_active": false,
+  "dealer_hand": [],
+  "dealer_value": 0,
+  "dealer_blackjack": false,
+  "drawing": false,
+  "deck_state": {
+    "cards": [
+      {
+        "suit": "♣",
+        "value": "5"
+      },
+      {
+        "suit": "♥",
+        "value": "2"
+      },
+      {
+        "suit": "♣",
+        "value": "2"
+      },
+      {
+        "suit": "♣",
+        "value": "4"
+      },
+      {
+        "suit": "♥",
+        "value": "6"
+      },
+      {
+        "suit": "♠",
+        "value": "Q"
+      },
+      {
+        "suit": "♣",
+        "value": "9"
+      },
+      {
+        "suit": "♦",
+        "value": "3"
+      },
+      {
+        "suit": "♠",
+        "value": "9"
+      },
+      {
+        "suit": "♥",
+        "value": "8"
+      },
+      {
+        "suit": "♣",
+        "value": "6"
+      },
+      {
+        "suit": "♦",
+        "value": "7"
+      },
+      {
+        "suit": "♥",
+        "value": "3"
+      },
+      {
+        "suit": "♥",
+        "value": "9"
+      },
+      {
+        "suit": "♠",
+        "value": "8"
+      },
+      {
+        "suit": "♠",
+        "value": "7"
+      },
+      {
+        "suit": "♠",
+        "value": "3"
+      },
+      {
+        "suit": "♠",
+        "value": "5"
+      },
+      {
+        "suit": "♠",
+        "value": "6"
+      },
+      {
+        "suit": "♣",
+        "value": "3"
+      },
+      {
+        "suit": "♦",
+        "value": "5"
+      },
+      {
+        "suit": "♣",
+        "value": "7"
+      },
+      {
+        "suit": "♦",
+        "value": "2"
+      },
+      {
+        "suit": "♥",
+        "value": "5"
+      },
+      {
+        "suit": "♥",
+        "value": "4"
+      },
+      {
+        "suit": "♥",
+        "value": "7"
+      },
+      {
+        "suit": "♦",
+        "value": "4"
+      },
+      {
+        "suit": "♠",
+        "value": "4"
+      },
+      {
+        "suit": "♦",
+        "value": "6"
+      },
+      {
+        "suit": "♠",
+        "value": "2"
+      },
+      {
+        "suit": "♣",
+        "value": "K"
+      },
+      {
+        "suit": "♦",
+        "value": "A"
+      },
+      {
+        "suit": "♦",
+        "value": "K"
+      },
+      {
+        "suit": "♣",
+        "value": "J"
+      },
+      {
+        "suit": "♥",
+        "value": "J"
+      },
+      {
+        "suit": "♦",
+        "value": "10"
+      },
+      {
+        "suit": "♦",
+        "value": "Q"
+      },
+      {
+        "suit": "♠",
+        "value": "A"
+      },
+      {
+        "suit": "♣",
+        "value": "A"
+      },
+      {
+        "suit": "♠",
+        "value": "10"
+      },
+      {
+        "suit": "♥",
+        "value": "Q"
+      },
+      {
+        "suit": "♣",
+        "value": "Q"
+      },
+      {
+        "suit": "♥",
+        "value": "10"
+      },
+      {
+        "suit": "♦",
+        "value": "8"
+      },
+      {
+        "suit": "♠",
+        "value": "J"
+      },
+      {
+        "suit": "♦",
+        "value": "9"
+      },
+      {
+        "suit": "♥",
+        "value": "K"
+      },
+      {
+        "suit": "♦",
+        "value": "J"
+      },
+      {
+        "suit": "♠",
+        "value": "K"
+      },
+      {
+        "suit": "♣",
+        "value": "8"
+      },
+      {
+        "suit": "♥",
+        "value": "A"
+      },
+      {
+        "suit": "♣",
+        "value": "10"
+      }
+    ],
+    "card_index": 9,
+    "shuffle_point": 18,
+    "advantage_mode": true,
+    "game_state": {
+      "dealer_value": 9,
+      "cards_remaining": 44
+    }
+  },
+  "game_in_progress": false
+}

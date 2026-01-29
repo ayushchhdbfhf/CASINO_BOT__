@@ -1,0 +1,2315 @@
+{
+  "DealerJack_Bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T04:25:54.015000",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "My_Party": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T04:25:58.439106",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "_Maze_BOT": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T04:26:01.467046",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Experiment_bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T04:26:02.569018",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "NAMASTA_bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T04:26:03.812326",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Alive_bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T04:26:04.649249",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "1Hello_bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T04:26:06.032144",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "kingavatar": {
+    "chips": 23300,
+    "wins": 1,
+    "losses": 9,
+    "last_login": "2025-11-14T05:51:39.629274",
+    "total_wagered": 0,
+    "total_won": 20
+  },
+  "iam.ayeman": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T06:00:18.087484",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "F0RG0TTEN_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T06:38:16.163015",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Zx._QUEEN": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T06:44:15.732800",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "urva.kha": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T07:52:10.203628",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "_.nimo": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T09:42:52.147274",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "LAWIN.K": {
+    "chips": 10,
+    "wins": 0,
+    "losses": 1,
+    "last_login": "2025-11-14T09:48:24.551362",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Social_Music": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T09:57:19.857079",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Lord_Darkness_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T11:39:45.120088",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Miorala._": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T13:19:12.209955",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Raqawi15": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T13:20:43.547715",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "ObamaXe": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T13:21:37.590529",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Ajay_InhisBag": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T13:40:13.467181",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "LOvers51": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T13:57:00.741492",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "sunrise0717": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T16:07:32.421933",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "M.AMEEN_14": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T16:14:34.453945",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Kiran.Angel.1": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T17:57:32.108106",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Ghoulsgrim": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T19:35:09.712960",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Ruhi._": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T19:52:51.213492",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "enjoytech": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-14T22:59:11.786583",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Kerthrun1403": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-15T00:27:49.683416",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "mmmmmmmmmmmmmmmmmmmmmm12345": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-15T03:16:15.969534",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Brownie_22": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-15T03:43:40.517291",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Dusky_Veil": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-15T09:10:42.310258",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Lucky_charmz_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-15T11:26:09.041825",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "starfish64": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-17T05:50:12.687941",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "JCJoy": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-18T04:50:20.311278",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "HardSet14": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-18T04:54:34.657635",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "yaser08": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-18T04:55:20.298304",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Ghosttt6": {
+    "chips": 0,
+    "wins": 1,
+    "losses": 1,
+    "last_login": "2025-11-21T03:56:49.981875",
+    "total_wagered": 30,
+    "total_won": 20
+  },
+  "grimreaper676": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-11-25T18:48:36.826916",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Ayysun": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 1,
+    "last_login": "2025-12-03T09:21:51.292850",
+    "total_wagered": 10,
+    "total_won": 0
+  },
+  "moi_meme3": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 6,
+    "last_login": "2025-12-03T09:26:04.325822",
+    "total_wagered": 30,
+    "total_won": 0
+  },
+  "xRazzor_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 2,
+    "last_login": "2025-12-06T03:31:28.607990",
+    "total_wagered": 10,
+    "total_won": 0
+  },
+  "Ray___._": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-06T03:32:18.988405",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "FinalDestinationn": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-08T23:55:13.739846",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "me_no_body": {
+    "chips": 2152,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-13T11:13:21.517878",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Tzok": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-13T11:36:36.088453",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "somepretty_libra": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-13T11:38:15.731210",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "viten_": {
+    "chips": 0,
+    "wins": 1,
+    "losses": 0,
+    "last_login": "2025-12-13T11:46:05.741017",
+    "total_wagered": 1000,
+    "total_won": 2000
+  },
+  "Scary_house": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-14T09:41:55.160607",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "unbelievable_liar": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-14T09:46:21.143022",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "minion_.z": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-14T09:47:27.803335",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "MochiChild": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-16T12:16:52.836713",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Taloyerash": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-16T12:17:28.095354",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Sholy1954": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T10:53:37.479751",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "M_ka0": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 2,
+    "last_login": "2025-12-18T10:57:41.840703",
+    "total_wagered": 10,
+    "total_won": 0
+  },
+  "1.TOBI.1": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 2,
+    "last_login": "2025-12-18T12:45:59.007242",
+    "total_wagered": 50,
+    "total_won": 0
+  },
+  "PraiseMe_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T13:03:45.075691",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Lol_Zoe2": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T13:04:47.240166",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Xxx_L6": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T13:05:19.439153",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "ald_girl0506": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T13:05:28.817585",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Alllliiiii1": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T13:05:56.735725",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "HEARTBREAKCORE": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T13:26:32.479828",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "snoojie": {
+    "chips": 10,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T13:44:30.121838",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "_Ghost04": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T13:49:11.067934",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "gothbatqueen": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T13:50:29.891410",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Drip_king_10": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T14:03:40.657533",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Saman999": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T14:05:26.484455",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "SO_TA": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T14:08:45.720494",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "xabell_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-18T14:15:03.469247",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "matin.tza": {
+    "chips": 0,
+    "wins": 8,
+    "losses": 14,
+    "last_login": "2025-12-18T14:21:00.973251",
+    "total_wagered": 257,
+    "total_won": 211
+  },
+  "_Thora_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-19T00:00:55.512473",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Sweete_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-19T01:11:22.871630",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "SV10": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-19T01:12:03.349194",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Khorb": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-19T01:14:51.389529",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "_AVATAR__": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-19T02:11:43.044525",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "_VENOMWOLF": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-22T17:19:17.791791",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "MsDrak": {
+    "chips": 647730,
+    "wins": 38,
+    "losses": 179,
+    "last_login": "2025-12-27T17:00:26.492354",
+    "total_wagered": 1025035,
+    "total_won": 557434,
+    "last_daily": "2025-12-29T00:36:27.249087"
+  },
+  "Isabel_1310": {
+    "chips": 3,
+    "wins": 2,
+    "losses": 23,
+    "last_login": "2025-12-27T17:03:42.637340",
+    "total_wagered": 6964,
+    "total_won": 40
+  },
+  "MsDrak_": {
+    "chips": 20000,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T17:59:46.049592",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Liedson__b4by": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:01:13.534087",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "liedson_b4by": {
+    "chips": 10000,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:07:00.682565",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "moshaly": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:20:40.071675",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "star_cherry_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:20:54.252194",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "7.UB": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:25:40.230163",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "DemonG0D": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:26:45.691777",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "EunSeoyeon": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:27:14.988785",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "StarlikeGardening": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:27:16.243659",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "good_1.21": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 2,
+    "last_login": "2025-12-27T18:27:30.377339",
+    "total_wagered": 20,
+    "total_won": 0
+  },
+  "YA_S7": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:27:35.708761",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "03.R3": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:28:16.438471",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "5_ay": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:28:33.564928",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "raha_6722": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:28:48.337569",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "x_wonder_x": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:29:08.809241",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "jacob_331": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:30:31.520081",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Wingless_Nymph": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:31:01.672429",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "nikitha16": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:48:24.359170",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "lethalangel": {
+    "chips": 0,
+    "wins": 4,
+    "losses": 7,
+    "last_login": "2025-12-27T18:50:20.142072",
+    "total_wagered": 440,
+    "total_won": 520
+  },
+  "JsziNwx": {
+    "chips": 5,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:54:57.498359",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "LUCIAN76": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 3,
+    "last_login": "2025-12-27T18:56:21.490291",
+    "total_wagered": 20,
+    "total_won": 0
+  },
+  "Lovely_Deee": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T18:57:35.854754",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "_Zio": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 4,
+    "last_login": "2025-12-27T20:46:59.695266",
+    "total_wagered": 60,
+    "total_won": 0
+  },
+  "VoidKazuki": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T21:10:55.355467",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "lixxioup": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T21:21:52.419609",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "logy_24": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T21:22:55.653641",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "35.3": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 1,
+    "last_login": "2025-12-27T22:01:23.941416",
+    "total_wagered": 10,
+    "total_won": 0
+  },
+  "Bryan_999": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T22:18:53.243445",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Mamal_reza": {
+    "chips": 0,
+    "wins": 7,
+    "losses": 19,
+    "last_login": "2025-12-27T22:26:52.725195",
+    "total_wagered": 755,
+    "total_won": 620
+  },
+  "Pacheco3605": {
+    "chips": 1167965,
+    "wins": 0,
+    "losses": 8,
+    "last_login": "2025-12-27T22:53:50.447963",
+    "total_wagered": 42035,
+    "total_won": 0
+  },
+  "_Eleggua_": {
+    "chips": 890000,
+    "wins": 0,
+    "losses": 1,
+    "last_login": "2025-12-27T23:08:01.170003",
+    "total_wagered": 10000,
+    "total_won": 0
+  },
+  "daniela_2210": {
+    "chips": 1000,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-27T23:39:46.536703",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "MALAK85": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T00:18:15.942893",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "pari_star": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T00:18:47.003149",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Avilioo": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T00:22:42.040587",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "SappyCrust": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T00:29:41.672624",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "liedson__b4by": {
+    "chips": 3000000,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T00:49:44.902167",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "rd213": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T03:38:14.203990",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "azdangersz_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T03:41:14.113182",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "r0h0m": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 4,
+    "last_login": "2025-12-28T03:45:59.152285",
+    "total_wagered": 40,
+    "total_won": 0
+  },
+  "_exit": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T03:47:25.731742",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "_._._._li": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T03:51:06.041721",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "nanix10": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T04:18:20.847109",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "The_Wolf12": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T05:03:53.305164",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "cinnamaroll35": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T05:09:15.993381",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Daniela_2210": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 2,
+    "last_login": "2025-12-28T09:21:33.154613",
+    "total_wagered": 10,
+    "total_won": 0
+  },
+  "A.R17": {
+    "chips": 0,
+    "wins": 1,
+    "losses": 1,
+    "last_login": "2025-12-28T09:30:48.538582",
+    "total_wagered": 35,
+    "total_won": 25
+  },
+  "baIiw": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 3,
+    "last_login": "2025-12-28T14:38:58.629101",
+    "total_wagered": 30000,
+    "total_won": 0
+  },
+  "xLoveable": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T14:39:12.814826",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "happybones": {
+    "chips": 907,
+    "wins": 1,
+    "losses": 24,
+    "last_login": "2025-12-28T14:40:21.772178",
+    "total_wagered": 35650,
+    "total_won": 20000
+  },
+  "UrgingRestaurateur": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T14:40:59.022726",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "A_00112244": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T14:43:15.725586",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Meridette": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T14:43:18.425716",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "74.832": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T14:44:22.880778",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Hadis_017": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T14:45:35.249261",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "fatemeh1243": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T14:45:38.079543",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "TriFox": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T14:54:44.134714",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Mmmm2222222": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T14:57:12.308915",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Handsome777": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 2,
+    "last_login": "2025-12-28T15:03:39.144416",
+    "total_wagered": 10,
+    "total_won": 0
+  },
+  "unfriendlyme": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 2,
+    "last_login": "2025-12-28T15:10:21.963590",
+    "total_wagered": 10,
+    "total_won": 0
+  },
+  "idk_shinau": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T15:10:39.260779",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "exoticmiguel": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 5,
+    "last_login": "2025-12-28T15:11:13.999347",
+    "total_wagered": 90,
+    "total_won": 0
+  },
+  "Leo9696": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 2,
+    "last_login": "2025-12-28T15:12:49.383205",
+    "total_wagered": 10,
+    "total_won": 0
+  },
+  "qatari_khalid": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T15:13:47.593622",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "getsdough.exotic": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 4,
+    "last_login": "2025-12-28T15:24:07.273850",
+    "total_wagered": 50,
+    "total_won": 0
+  },
+  "Greyywater": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T15:24:26.238535",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Wenziaa_": {
+    "chips": 20,
+    "wins": 1,
+    "losses": 2,
+    "last_login": "2025-12-28T15:26:25.407236",
+    "total_wagered": 30,
+    "total_won": 20
+  },
+  "Lillitte88": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T15:28:16.285894",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Soul_Mate1": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T15:30:11.645693",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Baddie640": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T15:33:06.907790",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Denn111": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T15:55:25.053425",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Offh1": {
+    "chips": 0,
+    "wins": 1,
+    "losses": 6,
+    "last_login": "2025-12-28T19:47:25.946522",
+    "total_wagered": 40,
+    "total_won": 20
+  },
+  "YU0_0KAI": {
+    "chips": 5,
+    "wins": 1,
+    "losses": 1,
+    "last_login": "2025-12-28T19:48:10.046262",
+    "total_wagered": 30,
+    "total_won": 25
+  },
+  "moon_1k_gold": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T20:01:56.527425",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Matmazellz": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 2,
+    "last_login": "2025-12-28T20:31:37.475696",
+    "total_wagered": 50,
+    "total_won": 0
+  },
+  "mupto": {
+    "chips": 0,
+    "wins": 1,
+    "losses": 9,
+    "last_login": "2025-12-28T20:33:00.732830",
+    "total_wagered": 170,
+    "total_won": 40
+  },
+  "Lea_anya": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T20:33:38.259723",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "54.hakaN": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T20:36:19.704093",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Madara__.7": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T21:19:18.340463",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "SwellHypoplasia": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T21:19:24.538665",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "7_scam": {
+    "chips": 0,
+    "wins": 1,
+    "losses": 11,
+    "last_login": "2025-12-28T22:20:19.333926",
+    "total_wagered": 120,
+    "total_won": 40
+  },
+  "SBJKING": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T22:20:24.155924",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "JustPeterrr": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-28T22:39:14.885424",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "solo_yooooooooooooo": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2025-12-30T00:03:41.609245",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "BoJi1": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 1,
+    "last_login": "2025-12-30T00:03:56.160656",
+    "total_wagered": 10,
+    "total_won": 0
+  },
+  "Shelooock": {
+    "chips": 2,
+    "wins": 1,
+    "losses": 3,
+    "last_login": "2025-12-30T00:03:57.016431",
+    "total_wagered": 142,
+    "total_won": 44
+  },
+  "hypertortuga": {
+    "chips": 15,
+    "wins": 2,
+    "losses": 1,
+    "last_login": "2025-12-30T03:41:26.618188",
+    "total_wagered": 35,
+    "total_won": 40
+  },
+  "SwindLerXZz": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-03T15:13:05.039710",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "zinexx": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-05T09:30:55.256527",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "WQ7R": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-05T18:38:07.276492",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Gary970": {
+    "chips": 8,
+    "wins": 0,
+    "losses": 1,
+    "last_login": "2026-01-07T10:59:02.054493",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Nadia1502112": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T11:23:47.411822",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "smochii": {
+    "chips": 18,
+    "wins": 1,
+    "losses": 0,
+    "last_login": "2026-01-07T12:12:40.094248",
+    "total_wagered": 10,
+    "total_won": 20
+  },
+  "Iamrichest": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T12:23:53.792744",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "SAM.369": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T12:29:19.682261",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Gody67": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T12:30:32.840455",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "trish_a1": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T12:30:49.280796",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "sn0tb4g": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T12:31:18.767902",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "DevieLW": {
+    "chips": 0,
+    "wins": 1,
+    "losses": 9,
+    "last_login": "2026-01-07T18:48:04.362766",
+    "total_wagered": 230,
+    "total_won": 200
+  },
+  "Uninstalled_": {
+    "chips": 0,
+    "wins": 1,
+    "losses": 2,
+    "last_login": "2026-01-07T18:48:17.666940",
+    "total_wagered": 30,
+    "total_won": 20
+  },
+  "chamz1tbd1": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T19:06:32.687615",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Bot6_bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T21:31:54.223259",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Bot1_bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T21:31:54.415250",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Bot2_bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T21:32:15.228923",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Bot7_bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T21:32:35.198928",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Bot8_bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T21:33:06.368559",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Bot4_bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T21:33:06.391808",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Bot5_bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T21:33:37.126252",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Bot3_bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T21:33:37.206190",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Bot9_bot": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-07T21:33:37.279100",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "BOTS_MAKER": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-08T10:38:23.583023",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "almalki19": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T15:40:17.564908",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "themumy1": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T15:42:17.938657",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Casbahh": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T15:44:13.069305",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Bugra_trade": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T15:45:11.292985",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Wartolu_7": {
+    "chips": 0,
+    "wins": 5,
+    "losses": 12,
+    "last_login": "2026-01-12T15:46:54.673833",
+    "total_wagered": 590,
+    "total_won": 460
+  },
+  "Mystic_SageX": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T15:49:05.100140",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "ChacaNiTozz": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T15:50:04.596956",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Mattstart": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T15:50:48.102059",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "__Abbz__": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T15:52:30.866360",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "BellyFuton": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T15:54:34.061321",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Make_love_not_war": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T15:57:10.817698",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Martha_cb": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T16:09:39.417340",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Goofyness": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T16:12:12.825052",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "ieezyodaddehh": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T16:19:06.178039",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "taaitu89": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T16:21:37.972682",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Hih_._._ii": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T16:22:41.010418",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "iTychO": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T16:57:54.907098",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "loner_if": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T17:11:56.219954",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "TR_zelax_9": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T18:01:53.940162",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Owl_Life": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T18:08:19.137116",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Tek_Ravza": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T19:28:20.047926",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "snwycomel": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T20:11:07.318358",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "UnsheatheCoiling": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T20:20:17.578174",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "__Rayden__": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-12T21:59:49.956151",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Ayllaa.0": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T05:36:14.203079",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "zeyzeyymiss": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T10:53:48.668331",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "yourbestfriend6": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T13:40:02.227336",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "venomfairy": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T14:38:39.757456",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "esra1161": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:06:09.808808",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "dolunaykizi": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:06:47.744370",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "melourenn_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:08:53.505587",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "no_r16": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:11:02.866247",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "alo_polis_mi_ihbar_var": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:14:06.274626",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "mara172": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:16:18.412104",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Xanesia": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:16:37.685252",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Tairamalka": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:17:25.182047",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Pika_Tostes": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:23:25.938756",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "PEACE_09": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:23:39.236442",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "AlongLusy": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:24:17.515423",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Annagelic": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:25:42.275620",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "gLooMi": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:26:16.046020",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "suuumii": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:26:37.122559",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "PunPunpom": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:26:51.419835",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Lernicolo": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:26:56.322199",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "morhe": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:27:07.386330",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Senti90": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:28:04.096942",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "UK_HARD_WORM": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:30:25.096098",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Chaos888": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:31:02.351228",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Nazliymiss__1": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:32:20.566573",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Safiyuuh": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:34:58.806602",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "alteanne_18": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:35:37.250944",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "_dreamy_cloud_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T16:39:09.270556",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "mini302": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-13T17:05:47.170930",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Enyer_1": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-14T11:02:20.137235",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "findig_und_balu": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-14T20:05:45.922813",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "LB.1": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T16:36:51.077373",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "sushitrash_b": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T16:41:21.796483",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "amiri251": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T16:44:55.021232",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "XxmirexX": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T16:45:22.738251",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "__Sveg__": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T16:45:33.561491",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Hastryan": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T16:47:04.237601",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Stephanie_Lorenz": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T16:47:15.795625",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "_zoma_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T16:47:24.043311",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Sofia_7770": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T16:48:48.313317",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "madine_2": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T16:50:02.997427",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "oa_n": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T16:57:31.307089",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "yolaakva": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:06:44.346229",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Sara_Sara19": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:22:23.599145",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "seshy1": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:26:54.232794",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "RottxnApplx": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:28:45.862079",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "N9.n9": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:32:33.696330",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "x.zya": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:33:29.587221",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "I_q16": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:33:32.782226",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "mira2239": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:34:12.526671",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "_Tarf": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:35:02.867863",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "M_____57": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:35:17.221888",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "H.FIM": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:36:25.642078",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Gihen1": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:37:15.491657",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "aa.75": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:38:44.533238",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "_.LM": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:39:14.766466",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "FiFiFiF": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:39:19.342682",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "_otbxx": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:39:28.888266",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "AYOUB_341": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:39:59.892155",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "E_K5": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:40:57.120324",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "YDK_FIHE": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:44:39.396313",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "4OD": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:45:27.579669",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Ayota_5": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:46:55.735495",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "aya.za7": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:47:26.212032",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Q.lll": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:48:39.796876",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "LND_": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:49:02.478620",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Mh45": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:50:47.156541",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "LP1N": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:52:45.746344",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Rorarius": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T17:56:23.289528",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "ROMEO_JOHNNY": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T18:51:26.874668",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "__Hala___": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-16T20:15:08.992631",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "__de_mon__02": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-17T15:41:54.521323",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "_DarK_Cool.Whip": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-17T15:47:55.910574",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Only_SSD": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-17T15:55:02.950069",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "Guilbril": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-17T15:58:49.754633",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "3naddd": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-17T15:59:14.122130",
+    "total_wagered": 0,
+    "total_won": 0
+  },
+  "vanessagirl.A": {
+    "chips": 0,
+    "wins": 0,
+    "losses": 0,
+    "last_login": "2026-01-17T15:59:48.456506",
+    "total_wagered": 0,
+    "total_won": 0
+  }
+}
