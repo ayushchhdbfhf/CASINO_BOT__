@@ -1,1 +1,3 @@
-highrise-bot
+highrise
+httpx
+asyncio
