@@ -10,9 +10,9 @@ BOT_FILE = "riggedfork3"
 
 BOT_CLASS = "BlackjackBot"
 
-ROOM_ID = "663da7935f9d75c3f42bf455"
+ROOM_ID = "6984244ea07f5aad4704add1"
 
-API_TOKEN = "a01755ec78266a5363c15cdf1ae98cbbf539ea12e7916b0ed1353ebba80def94"
+API_TOKEN = "140b6e8a089ab7785ec154d26d52708b2ab6d7464cfa81a68da48053b5f6bff2"
 
 def start():
 
